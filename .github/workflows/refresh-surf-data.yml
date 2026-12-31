@@ -1,0 +1,43 @@
+name: Refresh surf data
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'surf/api/**'
+      - 'surf/scripts/**'
+      - '.github/workflows/refresh-surf-data.yml'
+permissions:
+  contents: write
+concurrency:
+  group: refresh-surf-data
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch fresh CDIP and NOAA data
+        id: refresh
+        continue-on-error: true
+        run: node surf/scripts/refresh-data.mjs
+      - name: Publish updated snapshots
+        run: |
+          git add surf/data/waves.json surf/data/tides.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh surf data"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Report upstream failures
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1

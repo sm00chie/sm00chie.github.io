@@ -1,15 +1,12 @@
 # SD Surf Cams
 
-## GitHub Pages
+The maintained public app is hosted at https://tylerw.fyi/surf/ via GitHub Pages.
 
-The maintained app is hosted at https://tylerw.fyi/surf/ in the personal-site repository. No Vercel service is required.
+- `index.html` and `insights.js` render the dashboard, camera previews and spot directory.
+- `api/` contains the NOAA and CDIP fetchers reused by `scripts/refresh-data.mjs` (Node 22).
+- `data/` contains high/low and hourly NOAA predictions (UTC) and CDIP nearshore snapshots with absolute observation timestamps.
+- `.github/workflows/refresh-surf-data.yml` refreshes the committed snapshots every 30 minutes, on relevant pushes, and on manual workflow runs. Failed fetches leave the last successful snapshot intact.
+- The browser requests NOAA predictions directly with a snapshot fallback. For CDIP it reads raw GitHub first, then the deployed snapshot, because automated commits may not trigger Pages builds.
+- CDIP readings older than three hours or without absolute timestamps are not displayed. Camera links remain available independently. Wave heights are modeled nearshore heights, not breaking wave estimates; some nearby beaches share proxy points. Wind descriptions assume a west-facing PB / La Jolla coast.
 
-- `index.html` and `insights.js`: dashboard, condition cues, and spot comparisons.
-- `map.html` and the `*-test.html` pages: original map and camera experiments.
-- `api/`: original data handlers, now reused by `scripts/refresh-data.mjs` under Node 22.
-- `data/`: NOAA high/low predictions (explicit UTC) and CDIP nearshore snapshots.
-Automatic refresh is pending approval. Run `node surf/scripts/refresh-data.mjs` to regenerate snapshots; commit the changed JSON files to publish new readings. The proposed scheduled workflow has not been installed.
-
-The browser reads snapshots from the public repository's raw GitHub URL, with the deployed snapshot as a fallback. This avoids relying on a Pages rebuild after commits made by GITHUB_TOKEN. Old wave readings are visibly flagged and excluded from comparisons. Open-Meteo and webcam media load directly from their providers.
-
-Wind labels assume a west-facing PB / La Jolla coast. Spot comparisons use fresh nearshore modeled heights at similar timestamps, not breaking-wave estimates or quality ratings. Nearby proxy points are identified in the list.
+Manual refresh: run `node surf/scripts/refresh-data.mjs` and commit the changed JSON files.

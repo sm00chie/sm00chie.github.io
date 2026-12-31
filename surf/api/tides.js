@@ -30,7 +30,16 @@ export default async function handler(req, res) {
     res.setHeader('Content-Type', 'application/json');
     const data = JSON.parse(text);
     if (!Array.isArray(data.predictions)) return res.status(502).json({error: 'tide_data_unavailable'});
-    return res.status(200).json({...data, timeZone: 'UTC'});
+    let hourly = [];
+    try {
+      url.searchParams.set('interval','h');
+      const hourlyResponse = await fetch(url, { signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'sd-surf-cams/1.0' } });
+      if (hourlyResponse.ok) {
+        const series = await hourlyResponse.json();
+        if (Array.isArray(series.predictions)) hourly = series.predictions;
+      }
+    } catch {}
+    return res.status(200).json({...data, timeZone: 'UTC', hourly});
   } catch (err) {
     return res.status(500).json({ error: 'tide_fetch_failed' });
   }
