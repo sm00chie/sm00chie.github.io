@@ -6,58 +6,40 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;circle cx='50' cy='50' r='50' fill='%23FF5500'/&gt;&lt;/svg&gt;">
 <meta name="robots" content="noindex, nofollow">
 <style>
-main{max-width:660px;margin:auto;color:#34271e}
-h1{font-size:clamp(1.85rem,5vw,2.45rem);letter-spacing:-.045em;line-height:1.13}
-h2{font-size:1.3rem;letter-spacing:-.03em;margin:2rem 0 .7rem}
-p{margin:0 0 1rem;color:#554c45;line-height:1.55}
-.recipe{background:#39261e;color:#fff6e8;padding:1.35rem 1.5rem;border-radius:12px;margin:1.5rem 0}
-.recipe h2{margin:0;font-size:1rem;font-weight:500;color:#f7ceaa}
-.metrics{display:flex;align-items:center;justify-content:space-between;padding:1rem 0}
-.metrics b{display:block;font-size:clamp(1.45rem,5vw,2.3rem);letter-spacing:-.05em;line-height:1.2}
-.metrics span{font-size:.86rem;color:#f7ddca}
-.metrics i{font-style:normal;color:#efac75;font-size:1.25rem}
-.recipe p{border-top:1px solid #725647;padding-top:1rem;color:#fff6e8;margin:0;font-size:.94rem}
-dl{margin:0 0 1rem}
-dl div{display:grid;grid-template-columns:30% 1fr;border-bottom:1px solid #e3dcd6;padding:.65rem 0;align-items:baseline}
-dt{color:#615850}dd{margin:0}
-dd a{font-weight:550}
-small{font-size:.82rem;color:var(--muted);font-weight:400;letter-spacing:0}
-details{border-bottom:1px solid #e3dcd6}
-summary{display:flex;align-items:center;justify-content:space-between;padding:.72rem 0;cursor:pointer;font-weight:550;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";color:var(--link);font-size:1.3rem;line-height:1}
-details[open] summary:after{content:"−"}
-details p{font-size:.95rem}
-a:hover,summary:hover{color:var(--link-hover)}
-@media(max-width:480px){.recipe{padding:1rem}.metrics span{font-size:.75rem}.metrics i{font-size:.9rem}dl div{grid-template-columns:26% 1fr}main{font-size:.96rem}}
+main{max-width:660px;margin:auto}
+h1{font-size:clamp(1.8rem,5vw,2.35rem);line-height:1.16;letter-spacing:-.04em}
+p{margin:0 0 .65rem;line-height:1.58;color:#47413d}
+main>p{font-size:1.08rem;margin:0 0 1.7rem}
+ol{list-style:none;counter-reset:tip;padding:0;margin:0}
+li{position:relative;counter-increment:tip;padding:1.35rem 0 .9rem 3rem;border-top:1px solid #e4ded8}
+li:before{content:counter(tip);position:absolute;left:0;top:1.25rem;color:#9e3604;background:#f9ede3;border-radius:50%;font-weight:600;width:2rem;line-height:2rem;text-align:center}
+h2{font-size:1.23rem;letter-spacing:-.025em;margin:0 0 .55rem}
+summary{color:var(--link);cursor:pointer;font-weight:550;padding:.3rem 0}
+details p{margin:.55rem 0}
+@media(max-width:500px){li{padding-left:0}h2{padding-left:2.55rem;min-height:2rem;display:flex;align-items:center}li:before{top:1.35rem}}
 </style>
 </head><body>
 <header><a class="brand" href="/">tylerw</a><nav aria-label="Main navigation"><a href="/">Home</a><a href="/posts.html">Writing</a><a href="/projects.html">Projects</a></nav></header>
 <main>
-<h1>A beginner’s guide to espresso</h1>
-<p>Making café-quality espresso drinks at home is fun, and you can put together a great setup for under $500 if you shop around.</p>
-<section class="recipe">
-<h2>My starting recipe</h2>
-<div class="metrics"><div><b>18 g</b><span>Ground coffee</span></div><i aria-hidden="true">→</i><div><b>36 g</b><span>In the cup</span></div><i aria-hidden="true">·</i><div><b>25–30 s</b><span>From button press</span></div></div>
-<p>Use the Bambino’s single-wall double basket. Spread the grounds evenly and tamp level. Zero the scale with your cup on it. Start the timer and press the two-cup button. Press again just shy of 36 g to allow for a few last drops.</p>
-</section>
-<h2>Dialing in a new bag</h2>
-<p>Stir and taste. Change one thing at a time.</p>
-<details><summary>It ran fast and tastes sour</summary><p>Grind a little finer. Keep 18 g in and 36 g out so you can taste the difference.</p></details>
-<details><summary>It barely dripped</summary><p>Grind a little coarser. Keep the same dose and aim for 36 g again.</p></details>
-<details><summary>The timing looks right but the taste is off</summary><p>Keep the grind and dose steady. If it’s sour, let the shot run to 40 g. If it’s bitter or drying, stop at 32 g.</p></details>
-<details><summary>It tastes good but took 22 seconds</summary><p>You’re done. Write the grind setting and recipe on the bag for tomorrow.</p></details>
-<h2>What I use <small>· Amazon links</small></h2>
-<p>I’ve tried a few setups. I used to have a Breville Barista Pro and even repaired it myself before eventually replacing it. I’m happier with a separate grinder and espresso machine. I can change one and keep the other.</p>
-<dl>
-<div><dt>Machine</dt><dd><a href="https://www.amazon.com/dp/B0B1JPPG2L">Breville Bambino ↗</a></dd></div>
-<div><dt>Grinder</dt><dd><a href="https://www.amazon.com/dp/B0DRF9PB58">SHARDOR 64 mm ↗</a></dd></div>
-<div><dt>Scale</dt><dd><a href="https://www.amazon.com/dp/B0BNL5JCVR">My espresso scale ↗</a></dd></div>
-</dl>
-<p>Any scale that reads to 0.1 g and fits under your cup will do. Use the included tamper and skip the extra tools for now. I’d spend the difference on coffee.</p>
-<h2>Beans I’d start with</h2>
-<p>My two favorite roasters in San Diego are <a href="https://torque.coffee/collections/all-coffees">Torque ↗</a> and <a href="https://coffeecycleroasting.com/">Coffee Cycle ↗</a>. Torque’s site is especially good for picking a coffee and finding a brew ratio to try with it.</p>
-<p>For something you can find more widely, I like <a href="https://counterculturecoffee.com/products/12-oz-hologram">Counter Culture’s Hologram ↗</a>. It’s approachable enough for a first bag and complex enough to keep coming back to.</p>
+<h1>Five tips for better espresso at home</h1>
+<p>Making café-quality drinks at home is fun, and you can put together a great setup for under $500 if you shop around.</p>
+<ol role="list">
+<li><h2>Keep the machine simple</h2>
+<p>I used to have a Breville Barista Pro. I even repaired it myself before eventually replacing it. I’m happier with my <a href="https://www.amazon.com/dp/B0B1JPPG2L">Breville Bambino ↗</a> and a separate grinder. If one breaks or I want to upgrade, I can keep the other.</p></li>
+<li><h2>Save room in the budget for a good grinder</h2>
+<p>If you like lighter roasts, a good grinder is essential. They’re harder to extract, so being able to grind fine and make tiny, consistent adjustments really helps. I use the <a href="https://www.amazon.com/dp/B0DRF9PB58">SHARDOR 64 mm ↗</a>.</p></li>
+<li><h2>Start with a scale</h2>
+<p>Weighing the coffee going in and the espresso coming out makes a good shot much easier to repeat. <a href="https://www.amazon.com/dp/B0BNL5JCVR">Here’s my scale ↗</a>. Anything that fits under your cup and reads to 0.1 g will do.</p>
+<p>Use the tamper that came with the machine. I’d spend the rest on beans.</p></li>
+<li><h2>Start with coffee you already like</h2>
+<p>If you love the espresso at a café, buy a bag and ask how they brew it. You’ll know what you’re aiming for.</p>
+<p>My San Diego favorites are <a href="https://torque.coffee/collections/all-coffees">Torque ↗</a> and <a href="https://coffeecycleroasting.com/">Coffee Cycle ↗</a>. Torque’s site is great for choosing beans and finding brew ratios. For something widely available, try <a href="https://counterculturecoffee.com/products/12-oz-hologram">Counter Culture’s Hologram ↗</a>. It’s approachable and still has plenty of complexity.</p></li>
+<li><h2>Change one thing at a time</h2>
+<p>Keep the amount of coffee and the weight of the finished shot steady. If it pours too fast and tastes sour, grind finer. If it barely drips, grind coarser. Once it tastes good, write the setting on the bag.</p>
+<details><summary>Need a starting point for your first shot?</summary>
+<p>Try 18 g of ground coffee in the Bambino’s single-wall double basket. Spread it evenly and tamp level. Zero the scale with your cup on it.</p>
+<p>Start timing when you press the two-cup button. Press again just shy of 36 g. If it takes about 25–30 seconds, you’re in the ballpark. If it tastes good at 22 seconds, you’re done.</p></details></li>
+</ol>
 </main>
 <footer><div class="socials"><a href="https://x.com/0x7477">X</a><a href="https://github.com/sm00chie">GitHub</a><a href="https://dune.com/tt_tyler/">Dune Analytics</a><a href="https://www.linkedin.com/in/wtwallace/">LinkedIn</a></div><p>© Tyler Wallace</p></footer>
 </body></html>
