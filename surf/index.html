@@ -48,17 +48,36 @@ a:focus-visible,summary:focus-visible {outline:2px solid var(--accent);outline-o
 @media(max-width:760px){header{padding-top:20px;padding-bottom:15px}.cond{padding:12px}.condvalue{font-size:24px}.visualgrid{gap:12px}.camlist{grid-template-columns:1fr}.camrow:nth-child(2){border-top:1px solid var(--line)}.camrow:nth-child(even){border-left:0}}
 @media(max-width:540px){.visualgrid{grid-template-columns:1fr}.camrow{padding:12px}.wave{font-size:11px}.sectionheading{gap:4px;align-items:flex-start;flex-direction:column}}
 #tide-chart {margin-top:8px;color:var(--accent)}#tide-chart svg{display:block;width:100%;height:32px}.chartlabel{display:flex;justify-content:space-between;color:var(--muted);font-size:10px}
+header p{margin:7px 0 0;color:#c1d6dc;font-size:15px;line-height:1.5}
+.tools{position:relative;font-size:14px;color:var(--accent);margin-bottom:12px}
+.tools>a{position:absolute;left:0;top:0;line-height:40px;color:inherit;text-decoration:none}
+.weather summary{cursor:pointer;width:max-content;margin-left:auto;line-height:40px}
+.weather .conditions{margin-bottom:0}
+#spots{scroll-margin-top:1rem}
+@media(min-width:1000px){
+header,main{max-width:1280px}
+.directory{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:24px}
+.tools>a{display:none}
+.previews{display:flex;flex-direction:column}
+.visualgrid{order:-1;margin-bottom:12px}
+.weather summary{margin:0}
+.camlist{grid-template-columns:1fr}
+.camrow{min-height:41px;padding:9px 12px;gap:7px}
+.camrow:nth-child(2){border-top:1px solid var(--line)}
+.camrow:nth-child(even){border-left:none}
+.wave{font-size:11px}
+}
 </style></head><body>
-<header><a class="back" href="/projects.html">← Projects</a><h1>SD Surf Cams</h1></header><main>
-<div class="statusline"><span id="updated" aria-live="polite">Checking conditions…</span></div>
+<header><a class="back" href="/projects.html">← Projects</a><h1>SD Surf Cams</h1><p>Free surf cams from across San Diego County, all in one place.</p></header><main>
+<div class="directory"><div class="previews"><div class="tools"><a href="#spots">All 13 cams ↓</a><details class="weather"><summary>Conditions</summary><div class="statusline"><span id="updated" aria-live="polite">Checking conditions…</span></div>
 <section class="conditions" aria-label="Current conditions"><div class="cond"><div class="condlabel" id="swellLabel">Swell</div><div class="metric-line"><div class="condvalue" id="swell">—</div></div><div class="conddetail" id="swellDetail"></div></div><div class="cond"><div class="condlabel">Coastal wind</div><div class="metric-line"><div class="condvalue" id="wind">—</div></div><div class="conddetail" id="windDetail"></div></div><div class="cond"><div class="condlabel">Next tide</div><div class="condvalue" id="tide">—</div><div class="conddetail" id="tideDetail"></div><div id="tide-chart" hidden><svg viewBox="0 0 200 42" role="img" aria-label="NOAA predicted tide for the next 24 hours"><path id="tide-line" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg><div class="chartlabel"><span>Now</span><span>+24h</span></div></div></div><div class="cond"><div class="condlabel">Water</div><div class="condvalue" id="water">—</div><div class="conddetail" id="waterDetail"></div></div></section>
-<h2 class="sectiontitle">Surf cams</h2><section class="visualgrid">
+</details></div><section class="visualgrid" aria-label="Camera previews">
 <article class="livecard"><div class="cardhead"><a class="spot" href="https://thesurfersview.com/live-cams/california/windansea-beach-cam-and-surf-report/" target="_blank" rel="noopener">Windansea<span aria-hidden="true">↗</span></a></div><a href="https://thesurfersview.com/live-cams/california/windansea-beach-cam-and-surf-report/" target="_blank" rel="noopener"><div class="framewrap"><img id="windanseaSnapshot" src="https://ccn-media.coastalcameranetwork.com/sunba/windansea/latest.jpg" alt="Current Windansea beach webcam snapshot"><span class="imgfallback" aria-hidden="true">Open webcam ↗</span></div></a></article>
 <article class="livecard"><div class="cardhead"><a class="spot" href="https://thesurfersview.com/live-cams/california/pacific-beach-surf-cam-and-beach-report/" target="_blank" rel="noopener">Pacific Beach<span aria-hidden="true">↗</span></a></div><a href="https://thesurfersview.com/live-cams/california/pacific-beach-surf-cam-and-beach-report/" target="_blank" rel="noopener"><div class="framewrap"><img id="pbSnapshot" src="https://ccn-media.coastalcameranetwork.com/California/pacificbeach.stream/latest.jpg" alt="Current Pacific Beach webcam snapshot"><span class="imgfallback" aria-hidden="true">Open webcam ↗</span></div></a></article>
 <article class="livecard"><div class="cardhead"><a class="spot" href="https://www.ljshoreshotel.com/beach-cam/" target="_blank" rel="noopener">La Jolla Shores<span aria-hidden="true">↗</span></a></div><div class="framewrap"><iframe title="La Jolla Shores live webcam" allow="autoplay; fullscreen" allowfullscreen src="https://g1.ipcamlive.com/player/player.php?alias=603d26c2977cf"></iframe></div></article>
 <article class="livecard"><div class="cardhead"><a class="spot" href="https://www.skylinewebcams.com/en/webcam/united-states/california/encinitas/encinitas-california.html" target="_blank" rel="noopener">Moonlight / Encinitas<span aria-hidden="true">↗</span></a></div><a href="https://www.skylinewebcams.com/en/webcam/united-states/california/encinitas/encinitas-california.html" target="_blank" rel="noopener"><div class="framewrap"><img id="encinitasSnapshot" src="https://embed.skylinewebcams.com/img/3461.jpg" alt="Current Encinitas beach webcam snapshot"><span class="imgfallback" aria-hidden="true">Open webcam ↗</span></div></a></article>
 </section>
-<div class="sectionheading"><h2 class="sectiontitle">All spots</h2><span id="wave-status" aria-live="polite">Checking nearshore data…</span></div><section class="maplist">
+</div><div id="spots" tabindex="-1"><div class="sectionheading"><h2 class="sectiontitle">All cams</h2><span id="wave-status" aria-live="polite">Checking nearshore data…</span></div><section class="maplist">
 <details class="mapdetails"><summary>Show coast map</summary><div class="map"><div class="coast"></div><div class="oceanlabel">Pacific Ocean</div><div class="citylabel">San Diego County coast</div>
 <a class="pin left" style="top:6%" href="https://hdontap.com/stream/155380/" target="_blank" rel="noopener"><span class="pin-dot"></span><span class="pin-label">Carlsbad Beach</span></a>
 <a class="pin" style="top:13%" href="https://hdontap.com/stream/177276/" target="_blank" rel="noopener"><span class="pin-dot"></span><span class="pin-label">Terramar Point</span></a>
@@ -88,7 +107,7 @@ a:focus-visible,summary:focus-visible {outline:2px solid var(--accent);outline-o
 <a class="camrow" href="https://thesurfersview.com/live-cams/california/pacific-beach-surf-cam-and-beach-report/" target="_blank" rel="noopener"><span class="camname">Pacific Beach</span><span class="wave" data-mop="D0405"></span><span class="camarrow" aria-hidden="true">↗</span></a>
 <a class="camrow" href="https://hdontap.com/stream/475932/" target="_blank" rel="noopener"><span class="camname">Crystal Pier</span><span class="wave" data-mop="D0405"></span><span class="camarrow" aria-hidden="true">↗</span></a>
 </div></section>
-<footer class="note">Modeled conditions and predictions: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9410170" target="_blank" rel="noopener">NOAA</a> · <a href="https://cdip.ucsd.edu/mops/?moplist=San_Diego_County&amp;pub=public&amp;xitem=pmtable" target="_blank" rel="noopener">CDIP</a>. Nearshore readings are wave height, period and direction, not breaking-wave heights.</footer></main>
+</div></div><footer class="note">Modeled conditions and predictions: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9410170" target="_blank" rel="noopener">NOAA</a> · <a href="https://cdip.ucsd.edu/mops/?moplist=San_Diego_County&amp;pub=public&amp;xitem=pmtable" target="_blank" rel="noopener">CDIP</a>. Nearshore readings are wave height, period and direction, not breaking-wave heights.</footer></main>
 <script src="./insights.js?v=20261230"></script>
 <script>
 const snapshots = document.querySelectorAll('.framewrap img');
