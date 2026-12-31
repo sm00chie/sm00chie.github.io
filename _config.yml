@@ -1,8 +1,8 @@
 # _config.yml
 title: Tyler Wallace
-description: Personal website and blog
+description: Personal website, writing, and projects
 baseurl: ""
-url: "https://sm00chie.github.io/"
+url: "https://tylerw.fyi"
 
 # Build settings
 markdown: kramdown
