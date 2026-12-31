@@ -9,7 +9,7 @@
 main{max-width:660px;margin:auto}
 h1{font-size:clamp(1.8rem,5vw,2.35rem);line-height:1.16;letter-spacing:-.04em}
 p{margin:0 0 .65rem;line-height:1.58;color:#47413d}
-main>p{font-size:1.08rem;margin:0 0 1.7rem}
+.lead p{font-size:1.08rem;margin:0 0 1.7rem}
 ol{list-style:none;counter-reset:tip;padding:0;margin:0}
 li{position:relative;counter-increment:tip;padding:1.35rem 0 .9rem 3rem;border-top:1px solid #e4ded8}
 li:before{content:counter(tip);position:absolute;left:0;top:1.25rem;color:#9e3604;background:#f9ede3;border-radius:50%;font-weight:600;width:2rem;line-height:2rem;text-align:center}
@@ -17,18 +17,26 @@ h2{font-size:1.23rem;letter-spacing:-.025em;margin:0 0 .55rem}
 summary{color:var(--link);cursor:pointer;font-weight:550;padding:.3rem 0}
 details p{margin:.55rem 0}
 @media(max-width:500px){li{padding-left:0}h2{padding-left:2.55rem;min-height:2rem;display:flex;align-items:center}li:before{top:1.35rem}}
+.lead{display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:1.5rem;margin-bottom:1.65rem}
+.lead p{margin:0}
+main img{display:block;width:100%;object-fit:cover;border-radius:10px}
+.lead img{aspect-ratio:1;object-position:50% 78%}
+.scale{display:flow-root}
+.scale img{float:right;width:31%;aspect-ratio:3/4;object-position:50% 100%;margin:0 0 .7rem 1.3rem}
+@media(max-width:540px){.lead{grid-template-columns:1fr;gap:1rem}.lead img{aspect-ratio:1.85;object-position:50% 72%}.scale img{width:38%;margin-left:1rem}}
 </style>
 </head><body>
 <header><a class="brand" href="/">tylerw</a><nav aria-label="Main navigation"><a href="/">Home</a><a href="/posts.html">Writing</a><a href="/projects.html">Projects</a></nav></header>
 <main>
-<h1>Five tips for better espresso at home</h1>
-<p>Making café-quality drinks at home is fun, and you can put together a great setup for under $500 if you shop around.</p>
+<div class="lead"><div><h1>A beginner’s guide to espresso</h1>
+<p>Making café-quality drinks at home is fun, and you can put together a great setup for under $500 if you shop around.</p></div><img src="latte.jpg" alt="Latte art in a green cup beside my milk pitcher"></div>
 <ol role="list">
 <li><h2>Keep the machine simple</h2>
+<p>You don’t need to spend much on a machine. I’d check Facebook Marketplace first and ask to see it pull a shot and steam milk before buying.</p>
 <p>I used to have a Breville Barista Pro. I even repaired it myself before eventually replacing it. I’m happier with my <a href="https://www.amazon.com/dp/B0B1JPPG2L">Breville Bambino ↗</a> and a separate grinder. If one breaks or I want to upgrade, I can keep the other.</p></li>
 <li><h2>Save room in the budget for a good grinder</h2>
 <p>If you like lighter roasts, a good grinder is essential. They’re harder to extract, so being able to grind fine and make tiny, consistent adjustments really helps. I use the <a href="https://www.amazon.com/dp/B0DRF9PB58">SHARDOR 64 mm ↗</a>.</p></li>
-<li><h2>Start with a scale</h2>
+<li class="scale"><h2>Weigh your shots</h2><img src="shot.jpg" alt="A glass of espresso on the scale beneath the portafilter">
 <p>Weighing the coffee going in and the espresso coming out makes a good shot much easier to repeat. <a href="https://www.amazon.com/dp/B0BNL5JCVR">Here’s my scale ↗</a>. Anything that fits under your cup and reads to 0.1 g will do.</p>
 <p>Use the tamper that came with the machine. I’d spend the rest on beans.</p></li>
 <li><h2>Start with coffee you already like</h2>
