@@ -6,58 +6,57 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;circle cx='50' cy='50' r='50' fill='%23FF5500'/&gt;&lt;/svg&gt;">
 <meta name="robots" content="noindex, nofollow">
 <style>
-main{max-width:670px;margin:auto}
-h1{font-size:clamp(1.72rem,5vw,2.18rem);letter-spacing:-.04em}
-h2{margin:2.1rem 0 .8rem;font-size:1.25rem;letter-spacing:-.025em}
-p,li,dd{color:#404040}
-p{margin-bottom:1rem}
-.recipe{display:grid;grid-template-columns:repeat(3,1fr);background:#f4ede4;color:#4b2e1d;border-radius:8px;text-align:center;padding:1.2rem 0;margin:1.25rem 0}
-.recipe div+div{border-left:1px solid #d8c8b7}
-.recipe b{display:block;line-height:1.3;font-size:clamp(1.2rem,4vw,1.65rem);letter-spacing:-.04em}
-.recipe span{font-size:.85rem}
-ol{padding-left:1.4rem}
-li{padding-left:.22rem;margin-bottom:.65rem}
-li::marker{color:var(--link);font-weight:600}
-dl{margin:0 0 1.2rem}
-dl div{border-top:1px solid var(--line);display:grid;grid-template-columns:34% 1fr;gap:1rem;padding:.85rem 0}
-dt{font-weight:600}dd{margin:0}
-@media(max-width:540px){dl div{grid-template-columns:1fr;gap:.15rem}.recipe span{font-size:.77rem}}
+main{max-width:660px;margin:auto;color:#34271e}
+h1{font-size:clamp(1.85rem,5vw,2.45rem);letter-spacing:-.045em;line-height:1.13}
+h2{font-size:1.3rem;letter-spacing:-.03em;margin:2rem 0 .7rem}
+p{margin:0 0 1rem;color:#554c45;line-height:1.55}
+.recipe{background:#39261e;color:#fff6e8;padding:1.35rem 1.5rem;border-radius:12px;margin:1.5rem 0}
+.recipe h2{margin:0;font-size:1rem;font-weight:500;color:#f7ceaa}
+.metrics{display:flex;align-items:center;justify-content:space-between;padding:1rem 0}
+.metrics b{display:block;font-size:clamp(1.45rem,5vw,2.3rem);letter-spacing:-.05em;line-height:1.2}
+.metrics span{font-size:.86rem;color:#f7ddca}
+.metrics i{font-style:normal;color:#efac75;font-size:1.25rem}
+.recipe p{border-top:1px solid #725647;padding-top:1rem;color:#fff6e8;margin:0;font-size:.94rem}
+dl{margin:0 0 1rem}
+dl div{display:grid;grid-template-columns:30% 1fr;border-bottom:1px solid #e3dcd6;padding:.65rem 0;align-items:baseline}
+dt{color:#615850}dd{margin:0}
+dd a{font-weight:550}
+small{font-size:.82rem;color:var(--muted);font-weight:400;letter-spacing:0}
+details{border-bottom:1px solid #e3dcd6}
+summary{display:flex;align-items:center;justify-content:space-between;padding:.72rem 0;cursor:pointer;font-weight:550;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--link);font-size:1.3rem;line-height:1}
+details[open] summary:after{content:"−"}
+details p{font-size:.95rem}
+a:hover,summary:hover{color:var(--link-hover)}
+@media(max-width:480px){.recipe{padding:1rem}.metrics span{font-size:.75rem}.metrics i{font-size:.9rem}dl div{grid-template-columns:26% 1fr}main{font-size:.96rem}}
 </style>
 </head><body>
 <header><a class="brand" href="/">tylerw</a><nav aria-label="Main navigation"><a href="/">Home</a><a href="/posts.html">Writing</a><a href="/projects.html">Projects</a></nav></header>
 <main>
 <h1>A beginner’s guide to espresso</h1>
-<p>It’s easy to spend more on espresso accessories than on the machine itself. If I were starting over, I’d buy the same machine and grinder, a small scale, and a bag of really good coffee.</p>
-<h2>My setup</h2>
-<p><strong>Machine · <a href="https://www.amazon.com/dp/B0B1JPPG2L">Breville Bambino on Amazon ↗</a></strong><br>
-I use the basic Bambino. It’s small, heats up quickly, and has a steam wand if you like milk drinks. The basket and tamper that come with it are fine.</p>
-<p><strong>Grinder · <a href="https://www.amazon.com/dp/B0DRF9PB58">SHARDOR 64 mm on Amazon ↗</a></strong><br>
-This is where I’d spend money before upgrading the machine. A small change in grind size can turn a shot that pours out in 15 seconds into one that takes 30. You want a grinder that lets you make those small adjustments.</p>
-<p><strong>Scale.</strong> Get a cheap one that reads to 0.1 g and fits on the drip tray with a cup under the spouts. A timer is handy, but your phone works too.</p>
-<p>I’d skip the fancy tamper, bottomless portafilter, puck screens, and distribution tools for now. Put that money toward beans.</p>
-<h2>Picking a bag of beans</h2>
-<p>Start with a medium roast from a local roaster. Look for a recent roast date and tasting notes like chocolate, caramel, or nuts. If you like the espresso at a café, ask what they’re using and buy a bag. Now you know what you’re aiming for.</p>
-<p>Ask how many grams of coffee they use and how much espresso they get out. If you don’t have a recipe, try this one.</p>
-<h2>Your first shot</h2>
-<div class="recipe">
-<div><b>18 g</b><span>Ground coffee</span></div>
-<div><b>36 g</b><span>Espresso</span></div>
-<div><b>25–30 s</b><span>From start</span></div>
-</div>
-<ol>
-<li>Use the Bambino’s double-shot, single-wall basket. It’s the larger one with lots of little holes visible on the underside.</li>
-<li>Weigh out 18 g of finely ground coffee. Spread the grounds evenly in the basket, press straight down with the tamper, and lock the portafilter into the machine.</li>
-<li>Put your cup on the scale under the spouts and zero it. Press the two-cup button and start your timer at the same time.</li>
-<li>Press the button again just before the scale hits 36 g. A little more espresso will drip through. Stir, taste, and note how long it took.</li>
-</ol>
+<p>If you’re starting from scratch, I’d keep the setup simple. Get a grinder you can adjust in small steps, a cheap scale, and beans you’re excited to drink.</p>
+<section class="recipe">
+<h2>My starting recipe</h2>
+<div class="metrics"><div><b>18 g</b><span>Ground coffee</span></div><i aria-hidden="true">→</i><div><b>36 g</b><span>In the cup</span></div><i aria-hidden="true">·</i><div><b>25–30 s</b><span>From button press</span></div></div>
+<p>Use the Bambino’s single-wall double basket. Spread the grounds evenly and tamp level. Zero the scale with your cup on it. Start the timer and press the two-cup button. Press again just shy of 36 g to allow for a few last drops.</p>
+</section>
 <h2>Dialing in a new bag</h2>
-<p>For the next shot, keep the amount of coffee and espresso the same. Change just the grind size, a small step at a time.</p>
+<p>Stir and taste. Change one thing at a time.</p>
+<details><summary>It ran fast and tastes sour</summary><p>Grind a little finer. Keep 18 g in and 36 g out so you can taste the difference.</p></details>
+<details><summary>It barely dripped</summary><p>Grind a little coarser. Keep the same dose and aim for 36 g again.</p></details>
+<details><summary>The timing looks right but the taste is off</summary><p>Keep the grind and dose steady. If it’s sour, let the shot run to 40 g. If it’s bitter or drying, stop at 32 g.</p></details>
+<details><summary>It tastes good but took 22 seconds</summary><p>You’re done. Write the grind setting and recipe on the bag for tomorrow.</p></details>
+<h2>What I use <small>· Amazon links</small></h2>
 <dl>
-<div><dt>Fast, thin, or sour</dt><dd>If you hit 36 g well before 25 seconds and the shot tastes thin or sharp, grind a little finer.</dd></div>
-<div><dt>Slow, bitter, or dry</dt><dd>If the espresso barely drips or takes well over 30 seconds and tastes harsh, grind a little coarser.</dd></div>
-<div><dt>Time looks right, taste is off</dt><dd>Keep the grind steady. If it’s sour, try letting the shot run to 40 g. If it’s bitter, try stopping at 32 g.</dd></div>
+<div><dt>Machine</dt><dd><a href="https://www.amazon.com/dp/B0B1JPPG2L">Breville Bambino ↗</a></dd></div>
+<div><dt>Grinder</dt><dd><a href="https://www.amazon.com/dp/B0DRF9PB58">SHARDOR 64 mm ↗</a></dd></div>
+<div><dt>Scale</dt><dd><a href="https://www.amazon.com/dp/B0BNL5JCVR">My espresso scale ↗</a></dd></div>
 </dl>
-<p>If it tastes good at 22 seconds, you’re done. Write the grind setting and recipe on the bag so you can make it again tomorrow.</p>
+<p>Any scale that reads to 0.1 g and fits under your cup will do. Use the included tamper and skip the extra tools for now. I’d spend the difference on coffee.</p>
+<h2>Beans I’d start with</h2>
+<p>My two favorite roasters in San Diego are <a href="https://torque.coffee/collections/all-coffees">Torque ↗</a> and <a href="https://coffeecycleroasting.com/">Coffee Cycle ↗</a>. Torque’s site is especially good for picking a coffee and finding a brew ratio to try with it.</p>
+<p>For something you can find more widely, I like <a href="https://counterculturecoffee.com/products/12-oz-hologram">Counter Culture’s Hologram ↗</a>. It’s approachable enough for a first bag and complex enough to keep coming back to.</p>
 </main>
 <footer><div class="socials"><a href="https://x.com/0x7477">X</a><a href="https://github.com/sm00chie">GitHub</a><a href="https://dune.com/tt_tyler/">Dune Analytics</a><a href="https://www.linkedin.com/in/wtwallace/">LinkedIn</a></div><p>© Tyler Wallace</p></footer>
 </body></html>
