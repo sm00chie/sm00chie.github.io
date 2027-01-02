@@ -2,94 +2,94 @@
   "source": "CDIP MOP",
   "spots": {
     "D0405": {
-      "observedAt": "2027-01-01T17:00:00.000Z",
+      "observedAt": "2027-01-01T23:00:00.000Z",
       "date": "01/01",
-      "timeUTC": "17:00",
-      "hsM": 2.79,
-      "hsFt": 9.1535436,
-      "tpS": 16.7,
-      "direction": 256
+      "timeUTC": "23:00",
+      "hsM": 2.9,
+      "hsFt": 9.514436,
+      "tpS": 15.4,
+      "direction": 259
     },
     "D0453": {
-      "observedAt": "2027-01-01T17:00:00.000Z",
+      "observedAt": "2027-01-01T23:00:00.000Z",
       "date": "01/01",
-      "timeUTC": "17:00",
-      "hsM": 2.93,
-      "hsFt": 9.612861200000001,
-      "tpS": 16.7,
-      "direction": 264
+      "timeUTC": "23:00",
+      "hsM": 3,
+      "hsFt": 9.84252,
+      "tpS": 15.4,
+      "direction": 267
     },
     "D0502": {
-      "observedAt": "2027-01-01T17:00:00.000Z",
+      "observedAt": "2027-01-01T23:00:00.000Z",
       "date": "01/01",
-      "timeUTC": "17:00",
-      "hsM": 0.99,
-      "hsFt": 3.2480316,
-      "tpS": 12.3,
-      "direction": 260
+      "timeUTC": "23:00",
+      "hsM": 1.23,
+      "hsFt": 4.0354332,
+      "tpS": 9.1,
+      "direction": 261
     },
     "D0513": {
-      "observedAt": "2027-01-01T17:00:00.000Z",
+      "observedAt": "2027-01-01T23:00:00.000Z",
       "date": "01/01",
-      "timeUTC": "17:00",
-      "hsM": 1.01,
-      "hsFt": 3.3136484,
+      "timeUTC": "23:00",
+      "hsM": 1.28,
+      "hsFt": 4.1994752,
       "tpS": 8.2,
-      "direction": 280
+      "direction": 276
     },
     "D0618": {
-      "observedAt": "2027-01-01T17:00:00.000Z",
+      "observedAt": "2027-01-01T23:00:00.000Z",
       "date": "01/01",
-      "timeUTC": "17:00",
-      "hsM": 2.43,
-      "hsFt": 7.9724412000000004,
-      "tpS": 16.7,
-      "direction": 263
+      "timeUTC": "23:00",
+      "hsM": 2.5,
+      "hsFt": 8.2021,
+      "tpS": 15.4,
+      "direction": 265
     },
     "D0655": {
-      "observedAt": "2027-01-01T17:00:00.000Z",
+      "observedAt": "2027-01-01T23:00:00.000Z",
       "date": "01/01",
-      "timeUTC": "17:00",
-      "hsM": 2.41,
-      "hsFt": 7.9068244000000005,
-      "tpS": 16.7,
-      "direction": 266
+      "timeUTC": "23:00",
+      "hsM": 2.45,
+      "hsFt": 8.038058000000001,
+      "tpS": 15.4,
+      "direction": 267
     },
     "D0683": {
-      "observedAt": "2027-01-01T17:00:00.000Z",
+      "observedAt": "2027-01-01T23:00:00.000Z",
       "date": "01/01",
-      "timeUTC": "17:00",
-      "hsM": 2.43,
-      "hsFt": 7.9724412000000004,
-      "tpS": 16.7,
-      "direction": 260
+      "timeUTC": "23:00",
+      "hsM": 2.51,
+      "hsFt": 8.2349084,
+      "tpS": 15.4,
+      "direction": 263
     },
     "D0722": {
-      "observedAt": "2027-01-01T17:00:00.000Z",
+      "observedAt": "2027-01-01T23:00:00.000Z",
       "date": "01/01",
-      "timeUTC": "17:00",
-      "hsM": 2.58,
-      "hsFt": 8.4645672,
+      "timeUTC": "23:00",
+      "hsM": 2.56,
+      "hsFt": 8.3989504,
       "tpS": 16.7,
       "direction": 262
     },
     "D0768": {
-      "observedAt": "2027-01-01T17:00:00.000Z",
+      "observedAt": "2027-01-01T23:00:00.000Z",
       "date": "01/01",
-      "timeUTC": "17:00",
+      "timeUTC": "23:00",
       "hsM": 2.37,
       "hsFt": 7.775590800000001,
-      "tpS": 16.7,
-      "direction": 255
+      "tpS": 8.2,
+      "direction": 233
     },
     "D0843": {
-      "observedAt": "2027-01-01T17:00:00.000Z",
+      "observedAt": "2027-01-01T23:00:00.000Z",
       "date": "01/01",
-      "timeUTC": "17:00",
-      "hsM": 2.42,
-      "hsFt": 7.9396328,
-      "tpS": 7.1,
-      "direction": 211
+      "timeUTC": "23:00",
+      "hsM": 2.35,
+      "hsFt": 7.709974,
+      "tpS": 8.2,
+      "direction": 218
     }
   }
 }
